@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+
+# SmokeReset Gradle Wrapper Script for Linux / macOS / GitHub Actions
+if [ -n "$JAVA_HOME" ] ; then
+    JAVACMD="$JAVA_HOME/bin/java"
+else
+    JAVACMD="java"
+fi
+
+if command -v gradle >/dev/null 2>&1; then
+    exec gradle "$@"
+else
+    exec "$JAVACMD" "$@"
+fi

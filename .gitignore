@@ -1,0 +1,17 @@
+# Node & Dependencies
+node_modules/
+.expo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Android Build Outputs & Gradle
+.gradle/
+build/
+android/app/build/
+android/.gradle/
+local.properties
+
+# OS Junk
+.DS_Store
+Thumbs.db

@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "SmokeReset",
+    "slug": "smokereset",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#12181C"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.smokereset.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#12181C"
+      },
+      "package": "com.smokereset.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-localization",
+      "expo-asset"
+    ]
+  }
+}
